@@ -8,9 +8,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Kopi, a one-eyed orange stray, sleeps through thunder on my warm "
-    "motorbike seat, but the crinkle of a kerupuk packet brings him "
-    "running for one stolen cracker."
+    "Sambal, my scarred tabby, brings me one live gecko a week, drops it "
+    "in my left shoe, and looks personally offended when I scream instead "
+    "of eating it."
 )
 
 
